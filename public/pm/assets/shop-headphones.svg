@@ -1,0 +1,85 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+<defs>
+ <radialGradient id="floor" r=".5" cx=".5" cy=".5"><stop offset="0" stop-color="#253678" stop-opacity=".4"/><stop offset=".51" stop-color="#334a90" stop-opacity=".19"/><stop offset="1" stop-color="#5f6da5" stop-opacity="0"/></radialGradient>
+ <linearGradient id="outer" gradientUnits="userSpaceOnUse" x1="98" y1="180" x2="501" y2="80"><stop offset="0" stop-color="#1836a4"/><stop offset=".17" stop-color="#244aec"/><stop offset=".38" stop-color="#4973ff"/><stop offset=".52" stop-color="#7297ff"/><stop offset=".73" stop-color="#3b63ef"/><stop offset=".95" stop-color="#233eba"/><stop offset="1" stop-color="#10236a"/></linearGradient>
+ <linearGradient id="inner" gradientUnits="userSpaceOnUse" x1="134" x2="440" y1="65" y2="151"><stop offset="0" stop-color="#1733ac"/><stop offset=".19" stop-color="#152877"/><stop offset=".61" stop-color="#10183e"/><stop offset=".87" stop-color="#294ad7"/><stop offset="1" stop-color="#182c90"/></linearGradient>
+ <linearGradient id="strap" x2=".08" y2="1"><stop offset="0" stop-color="#141931"/><stop offset=".38" stop-color="#1f294f"/><stop offset=".66" stop-color="#344479"/><stop offset="1" stop-color="#0c1533"/></linearGradient>
+ <linearGradient id="cobalt" x1="0" x2=".35" y1="0" y2="1"><stop offset="0" stop-color="#5e88ff"/><stop offset=".18" stop-color="#3159ed"/><stop offset=".34" stop-color="#3354d9"/><stop offset=".7" stop-color="#18339c"/><stop offset="1" stop-color="#080f3a"/></linearGradient>
+ <linearGradient id="rail"><stop offset="0" stop-color="#0d1643"/><stop offset=".17" stop-color="#94a7de"/><stop offset=".24" stop-color="#e2efff"/><stop offset=".42" stop-color="#7794cc"/><stop offset=".58" stop-color="#a0baf5"/><stop offset=".72" stop-color="#505e97"/><stop offset="1" stop-color="#1b2952"/></linearGradient>
+ <linearGradient id="bevel" x1=".12" y1=".06" x2=".9" y2=".89"><stop offset="0" stop-color="#b9d8ff"/><stop offset=".09" stop-color="#5984ff"/><stop offset=".29" stop-color="#314db4"/><stop offset=".56" stop-color="#1b2f78"/><stop offset=".84" stop-color="#101a44"/><stop offset="1" stop-color="#6d92ff"/></linearGradient>
+ <linearGradient id="leather" x1=".22" y1="0" x2=".27" y2="1"><stop offset="0" stop-color="#303c71"/><stop offset=".11" stop-color="#54628f"/><stop offset=".21" stop-color="#323d69"/><stop offset=".41" stop-color="#1e294f"/><stop offset=".64" stop-color="#0f1633"/><stop offset=".85" stop-color="#060a1e"/><stop offset=".97" stop-color="#15204a"/><stop offset="1" stop-color="#1e2a54"/></linearGradient>
+ <radialGradient id="rim" cx=".54" cy=".52" r=".59" fx=".52" fy=".47"><stop offset="0" stop-color="#080c21"/><stop offset=".42" stop-color="#080d20"/><stop offset=".54" stop-color="#142049"/><stop offset=".66" stop-color="#343f73"/><stop offset=".76" stop-color="#202c53"/><stop offset=".86" stop-color="#121c42"/><stop offset="1" stop-color="#040619"/></radialGradient>
+ <radialGradient id="felt" cx=".64" cy=".71" r=".75"><stop offset="0" stop-color="#202945"/><stop offset=".62" stop-color="#0a1024"/><stop offset=".85" stop-color="#060918"/><stop offset="1" stop-color="#0b1329"/></radialGradient>
+ <radialGradient id="satin" cx=".26" cy=".04" r=".9"><stop offset="0" stop-color="#92b6ff"/><stop offset=".23" stop-color="#6288ff"/><stop offset=".52" stop-color="#395ff2"/><stop offset=".77" stop-color="#2341cf"/><stop offset="1" stop-color="#172d87"/></radialGradient>
+ <radialGradient id="shell" cx=".4" cy=".25" r=".79"><stop offset="0" stop-color="#517aff"/><stop offset=".45" stop-color="#3459e9"/><stop offset=".85" stop-color="#1b34b6"/><stop offset=".96" stop-color="#182da0"/><stop offset="1" stop-color="#182673"/></radialGradient>
+ <linearGradient id="edge" x1=".2" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#d4ecff"/><stop offset=".24" stop-color="#9dbdff"/><stop offset=".56" stop-color="#143798"/><stop offset="1" stop-color="#6275dd"/></linearGradient>
+ <radialGradient id="glow" cx=".5" cy=".1" r=".7"><stop offset="0" stop-color="#e5f7ff" stop-opacity=".45"/><stop offset=".7" stop-color="#dae4ff" stop-opacity="0"/></radialGradient>
+ <pattern id="fabric" width="3.4" height="4.1" patternUnits="userSpaceOnUse"><circle cx=".8" cy=".8" r=".79" fill="#6978ac"/><circle cx="2.5" cy="2.85" r=".79" fill="#6978ac"/></pattern>
+ <path id="cup" d="M2-104C49-104 74-65 74-6C74 52 51 103 6 103C-45 103-73 57-73-2C-73-66-46-104 2-104Z"/>
+ <path id="strip" d="M-51-59Q-30-117 17-104L20-101Q-24-108-51-59Z"/>
+</defs>
+<path d="M83.0 447.0a218.0 34.0 0 1 1 436.0 0a218.0 34.0 0 1 1 -436.0 0Z" fill="url(#floor)" opacity=".49"/>
+<path d="M246.0 454.0a106.0 18.0 0 1 1 212.0 0a106.0 18.0 0 1 1 -212.0 0Z" fill="url(#floor)" opacity=".68"/>
+<path d="M128.0 430.0a104.0 24.0 0 1 1 208.0 0a104.0 24.0 0 1 1 -208.0 0Z" fill="url(#floor)" opacity=".35"/>
+<!-- Rear cup and upholstered seal -->
+<g transform="translate(198 304) rotate(-19)">
+ <use xlink:href="#cup" transform="translate(-28 -6) scale(.94 1)" fill="url(#cobalt)" stroke="#122465" stroke-width="1.2"/>
+ <use xlink:href="#cup" transform="translate(-10 -2)" fill="#132268" stroke="url(#bevel)" stroke-width="2.6"/>
+ <path d="M-69-68Q-65-74-58-80M-91 2Q-92 19-86 36" stroke="#aec7ff" stroke-opacity=".56" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+ <use xlink:href="#cup" fill="url(#leather)"/>
+ <use xlink:href="#cup" transform="translate(10 0)" fill="url(#leather)"/>
+ <use xlink:href="#cup" transform="translate(14 0)" fill="none" stroke="#bcc8ff" stroke-opacity=".16" stroke-width="1.45"/>
+ <use xlink:href="#cup" transform="translate(18 0)" fill="url(#rim)"/>
+ <g transform="translate(22 0)">
+  <path d="M-39.0 0.0a39.0 68.0 0 1 1 78.0 0a39.0 68.0 0 1 1 -78.0 0Z" fill="#090b1b" stroke="#0f1737" stroke-width="3"/>
+  <path d="M-36.5 0.0a36.5 66.0 0 1 1 73.0 0a36.5 66.0 0 1 1 -73.0 0Z" fill="url(#felt)"/>
+  <path d="M-34.0 0.0a34.0 62.0 0 1 1 68.0 0a34.0 62.0 0 1 1 -68.0 0Z" fill="url(#fabric)" opacity=".17"/>
+  <path d="M-42-35C-33-81 4-98 31-62C21-90-25-110-42-35" fill="#dce2ff" opacity=".11"/>
+  <path d="M-34-31Q-48 4-31 40M-30 43l2 5" fill="none" stroke="#8b9ce3" stroke-opacity=".32" stroke-width="1.6" stroke-linecap="round"/>
+ </g>
+</g>
+<!-- Arcing headband and cushioned lining -->
+<path d="M99 192C80 87 161 29 265 31C371 31 449 102 450 197L418 212C404 127 356 91 277 83C198 76 158 126 155 201L156 228L128 244Z" fill="url(#inner)"/>
+<path d="M156 159C163 81 249 44 322 67Q392 87 422 154L416 182Q413 189 408 175C365 64 218 60 170 160Q160 182 155 168Z" fill="url(#strap)"/>
+<path d="M156 161C199 38 375 41 416 165" fill="none" stroke="#a5baff" stroke-opacity=".32" stroke-width="2"/>
+<path d="M171 152C186 111 233 84 276 85" fill="none" stroke="#a9baf0" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/>
+<path d="M116 188L135 183L153 256Q150 273 134 266Z" fill="url(#rail)"/>
+<path d="M100 207C64 73 171 13 301 24C450 37 510 127 480 261L434 252C462 136 391 68 292 57C189 45 111 93 129 198Z" fill="url(#outer)"/>
+<path d="M99 195C82 82 159 19 285 26Q446 34 479 157" stroke="#c9e2ff" stroke-opacity=".67" stroke-width="2.7" stroke-linecap="round" fill="none"/>
+<path d="M129 198C108 92 187 43 292 57Q429 72 440 182" stroke="#142b8e" stroke-width="2.2" fill="none"/>
+<path d="M101 142C125 15 323 9 422 85C288 6 126 44 101 142" fill="#e6f2ff" opacity=".28"/>
+<path d="M100 207L128 197L136 219L105 231Z" fill="url(#cobalt)" stroke="#182d8d" stroke-width="1.7"/>
+<path d="M104 212L130 204" stroke="#91aeff" stroke-width="1.7"/>
+<path d="M104 228L125 219L142 273Q144 284 134 287Q121 291 118 278Z" fill="url(#cobalt)"/>
+<path d="M111 235L124 277" stroke="#7a9af2" stroke-width="1.4" fill="none"/>
+<!-- Inner edge of the front cup -->
+<g transform="translate(405 344) rotate(18)">
+ <use xlink:href="#cup" transform="translate(-48 2) scale(.70 1)" fill="url(#leather)"/>
+ <path d="M-49-102H-13C76-92 79 77-2 103L-43 105Q-85 104-98 30Q-110-99-49-102Z" fill="url(#leather)"/>
+ <use xlink:href="#cup" transform="translate(-23 1) scale(.82 1)" fill="none" stroke="#070c20" stroke-width="2" opacity=".48"/>
+ <use xlink:href="#cup" transform="translate(-25 1) scale(.82 1)" fill="none" stroke="#8797c7" stroke-width="1.2" opacity=".34"/>
+ <path d="M-94-32Q-84-73-70-75M-95-23L-97-14" fill="none" stroke="#8d9bcd" stroke-width="1.6" opacity=".4" stroke-linecap="round"/>
+ <use xlink:href="#cup" transform="translate(-7) scale(.88 1.02)" fill="#091337"/>
+ <use xlink:href="#cup" transform="translate(-4) scale(.88 1.03)" fill="url(#bevel)" stroke="#111d4e" stroke-width="1.4"/>
+ <use xlink:href="#cup" transform="translate(1) scale(.88 1.03)" fill="url(#cobalt)" stroke="#7298ff" stroke-opacity=".48"/>
+ <use xlink:href="#cup" transform="translate(14 -1) scale(.94 1.04)" fill="url(#satin)"/>
+ <use xlink:href="#cup" transform="translate(20 -1) scale(.91 1.02)" fill="url(#shell)" stroke="url(#edge)" stroke-width="1.7"/>
+ <use xlink:href="#cup" transform="translate(26 -2) scale(.81 .95)" fill="url(#satin)" opacity=".85"/>
+ <path d="M-27-55C10-122 76-74 81-16Q50-79-27-55Z" fill="url(#glow)"/>
+ <path d="M-64 35L-56 56" stroke="#9db6ff" stroke-width="7" stroke-linecap="round" opacity=".64"/>
+ <path d="M-64 34L-56 55" stroke="#0c1747" stroke-width="5.7" stroke-linecap="round"/>
+ <circle cx="-49" cy="67" r="2.1" fill="#b7fff8"/>
+ <path d="M64 54Q60 62 55 66" stroke="#0e257d" stroke-linecap="round" stroke-width="3.5" fill="none"/>
+</g>
+<!-- Front suspension -->
+<g transform="translate(460 242) rotate(11)">
+ <rect x="-14" y="-12" width="24" height="68" rx="10" fill="url(#rail)"/>
+ <path d="M-23-27L22-30L21 11Q0 18-22 11Z" fill="url(#cobalt)" stroke="#1d338e"/>
+ <path d="M-22-18Q0-13 22-18" fill="none" stroke="#0c1e70" stroke-width="2.8"/>
+ <path d="M-22-16Q0-11 22-16" fill="none" stroke="#8eacff" stroke-width="1.1"/>
+ <path d="M-16 46C-17 22 12 21 14 44L13 86Q12 99-2 99Q-15 99-16 84Z" fill="url(#bevel)"/>
+ <path d="M-15 46C-14 27 11 23 12 44L11 85Q10 96-2 96Q-14 95-14 83Z" fill="url(#cobalt)"/>
+ <path d="M-11.0 82.0a10.0 11.0 0 1 1 20.0 0a10.0 11.0 0 1 1 -20.0 0Z" fill="#172e8f" stroke="#6487ed" stroke-width="1"/>
+ <path d="M-8.5 81.0a8.5 9.5 0 1 1 17.0 0a8.5 9.5 0 1 1 -17.0 0Z" fill="url(#satin)"/>
+</g>
+</svg>

@@ -1,0 +1,81 @@
+.omnibank-ui{--gold:#ffd18e;--light:#bbcce2;--mint:#87dfc6;--border:#344560;--tile:#1b2b45;display:flex;flex-direction:column;gap:10px;position:relative;width:100%;height:100%;padding:16px 21px 18px;background:radial-gradient(ellipse at 86% 5%,#1f3454,transparent 65%),#0e1b2f;color:#f9f9fb;font-size:16px;line-height:1.3;letter-spacing:-.2px;font-variant-numeric:tabular-nums;color-scheme:dark}
+.omnibank-ui b{font-weight:600}
+.omnibank-ui button{color:inherit;transition:background .23s,box-shadow .23s,transform .23s,color .23s}
+.omnibank-ui button:disabled{opacity:.55;cursor:default}
+.omnibank-ui button:focus-visible{outline:2px solid #aadeff;outline-offset:1px}
+.omnibank-ui button:hover:not(:disabled){box-shadow:inset 0 0 0 2px #ffffffaa}
+.omnibank-ui button:active:not(:disabled){transform:scale(.98)}
+.omnibank-ui :is(.ob-firm,.ob-caption,.ob-charthead,.ob-foot,.ob-ticks,.ob-cardtop,.ob-payment){display:flex;align-items:center;justify-content:space-between}
+.omnibank-ui :is(.ob-firm b,.ob-firm small,.ob-foot span,.ob-status,.ob-merchant,.ob-explain,.ob-linebtn,.ob-main ){display:flex;align-items:center;gap:8px}
+.omnibank-ui .ob-firm{height:32px;flex:none}
+.omnibank-ui .ob-firm b{font-size:17px;letter-spacing:-.4px}
+.omnibank-ui .ob-firm b span{display:grid;place-items:center;color:#13243b;background:var(--gold);width:26px;height:26px;font:italic 700 20px Georgia;border-radius:8px 8px 8px 1px}
+.omnibank-ui small,.omnibank-ui .ob-caption span,.omnibank-ui .ob-foot span,.omnibank-ui .ob-charthead span,.omnibank-ui .ob-ticks{font-size:13px;color:var(--light);font-weight:500}
+.omnibank-ui small{display:block}
+.omnibank-ui .ob-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.omnibank-ui .ob-account{border:1px solid #8ba7cc60;border-radius:12px;isolation:isolate;background:linear-gradient(120deg,#375070,#1a2e4d);height:105px;padding:10px 14px;display:flex;flex-direction:column;align-items:start;position:relative;overflow:hidden;transition:filter .35s,transform .35s,border-color .32s}
+.omnibank-ui .ob-account:nth-child(2){background:linear-gradient(130deg,#ffe4b0,#ea9d54);color:#281d1a}
+.omnibank-ui .ob-account:nth-child(3){background:linear-gradient(120deg,#dde6f0,#86a7c2);color:#17283d}
+.omnibank-ui .ob-account[aria-pressed=false]{filter:saturate(.55) brightness(.85);transform:translateY(3px)}
+.omnibank-ui .ob-account[aria-pressed=true]{border-color:#ffffffb0}
+.omnibank-ui .ob-account:hover{filter:none;transform:none}
+.omnibank-ui .ob-cardtop{width:100%}
+.omnibank-ui .ob-check{border:1px solid currentColor;width:20px;height:20px;display:grid;place-items:center;border-radius:7px}
+.omnibank-ui [aria-pressed=true] .ob-check{background:#0c1a31;color:#fff6e1;border-color:#ffffff99}
+.omnibank-ui .ob-contours{width:130px;height:115px;position:absolute;z-index:-1;right:0;bottom:0;opacity:.26;stroke:none}
+.omnibank-ui .ob-chip{width:29px;height:22px;stroke:none}
+.omnibank-ui .ob-account b{margin:auto 0 3px}
+.omnibank-ui .ob-account>span:last-child{letter-spacing:1px;font-size:14px}
+.omnibank-ui .ob-caption{margin-top:4px}
+.omnibank-ui .ob-ledger,.omnibank-ui .ob-panel{border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#172841;flex:1;min-height:0}
+.omnibank-ui .ob-line{display:grid;grid-template-columns:1fr 140px 94px;align-items:center;font-size:15px;padding:0 14px;height:33.33%;border-bottom:1px solid var(--border);animation:ob-slide .35s ease both;transition:background .35s}
+.omnibank-ui .ob-line:last-child{border:none}
+.omnibank-ui .ob-line>b{text-align:right}
+.omnibank-ui .ob-merchant>i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#ffffff0d}
+.omnibank-ui .ob-status{font-size:13px;font-weight:500;color:var(--light);gap:5px}
+.omnibank-ui :is(.ob-status:has(svg),.ob-foot span.ob-ok){color:var(--mint)}
+.omnibank-ui .ob-flag{background:#f4b25119}
+.omnibank-ui .ob-flag .ob-status,.omnibank-ui .ob-flag b,.omnibank-ui .ob-charthead span{color:var(--gold)}
+.omnibank-ui .ob-off{font-size:14px;color:#a8b9d1}
+.omnibank-ui .ob-foot{height:41px;flex:none}
+.omnibank-ui .ob-main,.omnibank-ui .ob-linebtn{padding:0 16px;height:40px;color:#1d202d;border-radius:10px;background:var(--gold);font-weight:600;font-size:15px}
+.omnibank-ui .ob-linebtn,.omnibank-ui .ob-back{background:#ffffff0c;color:#f3f7ff;border:1px solid #ffffff30}
+.omnibank-ui .ob-foot span i{background:var(--gold);border-radius:50%;width:9px;height:9px}
+.omnibank-ui .ob-payment{border-top:1px solid var(--border);padding-top:11px;gap:12px;height:60px}
+.omnibank-ui .ob-back{width:36px;height:36px;border-radius:9px;display:grid;place-items:center}
+.omnibank-ui .ob-payee{margin-right:auto}
+.omnibank-ui .ob-payment-num{text-align:right}
+.omnibank-ui .ob-payment b{font-size:19px}
+.omnibank-ui .ob-tabs{display:flex;gap:9px}
+.omnibank-ui .ob-signal,.omnibank-ui .ob-mode{border-radius:10px;flex:1;font-size:14px;font-weight:500;background:#2a3c56;color:var(--light);height:62px}
+.omnibank-ui .ob-signal b{display:block;font-size:18px;margin-top:3px;color:white}
+.omnibank-ui .ob-tabs [aria-pressed=true]{background:#f7cc9030;box-shadow:inset 0 0 0 1px var(--gold);color:var(--gold)}
+.omnibank-ui .ob-mode{height:40px;font-size:15px}
+.omnibank-ui .ob-panel{padding:13px 16px;display:flex;flex-direction:column;justify-content:space-between;animation:ob-slide .32s ease}
+.omnibank-ui .ob-bars{display:flex;align-items:end;gap:1%;height:66%;background:repeating-linear-gradient(to top,#45607d66 0px 1px,transparent 1px 33%);padding:0 1%}
+.omnibank-ui .ob-bars span{border-radius:3px 3px 0 0;flex:1;background:linear-gradient(#94b8dc,#5778a17d);animation:ob-graph .5s calc(.01s * var(--ob-i)) cubic-bezier(.23,1,.32,1) both;transform-origin:bottom}
+.omnibank-ui .ob-bars .ob-now{background:linear-gradient(#ffdfa1,#e8a45c)}
+.omnibank-ui .ob-factors{display:grid;gap:9px}
+.omnibank-ui .ob-factors div{display:grid;grid-template-columns:82px 1fr 34px;gap:12px;align-items:center;font-size:15px}
+.omnibank-ui .ob-factors i,.omnibank-ui .ob-factors b{display:block;border-radius:6px;height:9px;background:#465d7c}
+.omnibank-ui .ob-factors b{background:var(--gold);transform-origin:left;animation:ob-factor .6s ease-out}
+.omnibank-ui .ob-trees{display:flex;gap:9px}
+.omnibank-ui .ob-tree{padding:8px 0 6px;color:#e7effc;background:#ffffff09;border-radius:8px;flex:1;font-size:13px}
+.omnibank-ui .ob-tree[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--gold);background:#ffd18e14}
+.omnibank-ui .ob-net{display:block;width:54px;height:47px;margin:0 auto 3px;stroke:none}
+.omnibank-ui .ob-explain{font-size:14px;color:#d3dff1;animation:ob-slide .32s ease}
+.compact .omnibank-ui{padding:14px;gap:10px}
+.compact .omnibank-ui .ob-cards,.compact .omnibank-ui .ob-trees{gap:6px}
+.compact .omnibank-ui .ob-account{height:96px;padding:10px}
+.compact .omnibank-ui .ob-account b{font-size:15px}
+.compact .omnibank-ui .ob-line{grid-template-columns:1fr 78px 81px;padding:0 10px;font-size:14px}
+.compact .omnibank-ui .ob-merchant>i{display:none}
+.compact .omnibank-ui .ob-foot button{padding:0 11px;font-size:14px}
+.compact .omnibank-ui .ob-charthead b,.compact .omnibank-ui .ob-mode{font-size:14px}
+.compact .omnibank-ui .ob-payment b{font-size:17px}
+.compact .omnibank-ui .ob-signal b{font-size:15px}
+.compact .omnibank-ui .ob-panel{padding:13px 12px}
+@keyframes ob-slide{from{opacity:.18;transform:translateY(7px)}}
+@keyframes ob-graph{from{transform:scaleY(.03)}}
+@keyframes ob-factor{from{transform:scaleX(.03)}}
+@media(prefers-reduced-motion:reduce){.omnibank-ui *{transition:none;animation:none}}

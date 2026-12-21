@@ -1,5 +1,7 @@
 # Phoebe (Tszching) Wang — Portfolio
 
+**[Explore my AI product portfolio](https://phoebewong214.github.io/portfilo/pm/)** · [Source files](public/pm/) · English and Chinese demos for Trip.com, TikTok Shop, NetEase, RallyPoint, and OmniBank.
+
 Personal portfolio site built with React + Vite.
 
 🔗 **Live → [phoebewong214.github.io/portfilo](https://phoebewong214.github.io/portfilo/)**
