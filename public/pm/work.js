@@ -2,8 +2,8 @@
 const portfolio=[
 {
  id:'trip', title:['Trip.com','携程'], company:['Trip.com Group','携程集团'], role:['AI Product Intern','AI 产品经理实习生'], period:['Oct 2026 – Present','2026 年 10 月至今'], color:'#3658d9',
- headline:['When should AI ask a person to step in?','真人照片被判为 AI 生成，怎么减少误判？'],
- summary:['A real photo can look synthetic. A plausible travel tip can be wrong. I worked with operations, ML and engineering to decide what the model could check and what needed a reviewer.','在携程社区，我负责评估AI 生成人脸的识别策略、设计审核后台。复核时多看一遍高清原图，确实能减少误判，但也会漏掉更多 AI 生成的图片。这直接影响了我对复核时机的判断。'],
+ headline:['When should AI ask a person to step in?','如何减少 AI 检测对真人照片的误判？'],
+ summary:['A real photo can look synthetic. A plausible travel tip can be wrong. I worked with operations, ML and engineering to decide what the model could check and what needed a reviewer.','在携程社区，我从被误判的旅行照入手，评估模型在哪些情况下容易出错，再把审核员查证时需要的原图和游记整合到复核页面。'],
  parts:[
  ['Testing the cost of fewer false flags','识别策略｜把二次核验放在哪一步',
   'I examined real photos the detector had flagged as AI-generated. I designed a second pass that cross-checked several prompts, then inspected the face at higher resolution. On the same **358 labeled face clusters**, precision rose from **79.0% to 89.6%** and false positives fell from **17 to 5**. Recall also fell from **51.6% to 34.7%**. That made this a candidate for confirming a flag, with a clear cost if used for initial screening.',
@@ -51,7 +51,7 @@ const portfolio=[
   '我逐条标注没答对的提问，发现有些错误源于指标定义不一致，有些是系统认错了行业术语，或数据尚未更新。我推动统一指标口径，完善生成 SQL 前的知识检索和查询失败后的提示。A/B 实验中，一次命中率提升 **23%**，二次追问率从 **47% 降至 30%**。'],
  ['EasyCDP · Finding the right audience','EasyCDP｜提交前先预览选中的人群',
   'Through interviews and workflow analysis, I found that operators struggled to distinguish similar tags in a long list. I redesigned navigation around a tag tree, campaign filters and popularity ranking, with an audience preview before committing. Selection time fell **50%** and the reported satisfaction score rose from **3.8 to 4.6**.',
-  '访谈时我发现，运营人员要在一长串相似标签里反复查找，很容易选错。我把标签按层级组织起来，支持按场景筛选、按热度排序，并在提交前展示圈选结果。上线后，圈选用时缩短 **50%**，用户评分从 **3.8 升至 4.6**。'],
+  '访谈时我发现，运营人员要在一长串相似标签里反复查找，很容易选错。我把标签按层级组织起来，支持按场景筛选、按热度排序，并在提交前展示圈选结果。上线后，圈选用时缩短 **50%**，NPS 从 **3.8 升至 4.6**。'],
  ['EasyTag · Getting audiences into ad platforms','EasyTag｜减少跨平台投放时的配置错误',
   'I mapped how a tag became a segment, an audience package and finally a targeting rule. I worked with ad platform product managers to simplify API configuration across systems. Audience package accuracy rose **19%** and advertising ROI rose **13.6%**.',
   '同一批人群投放到不同广告平台，运营要分别配置接口。我和广告平台的产品经理逐步核对标签、人群包和定向规则的对应关系，简化接口配置。上线后，人群包准确率提升 **19%**，投放 ROI 提升 **13.6%**。']
@@ -59,7 +59,7 @@ const portfolio=[
 },
 {
  id:'rallypoint',title:['RallyPoint','RallyPoint'],company:['Northwestern University','美国西北大学'],role:['Solo capstone','独立毕业项目'],period:['Chicago','芝加哥'],color:'#126045',
- headline:['Helping a match turn into a game','球友找到了，为什么没人发邀请？'],
+ headline:['Helping a match turn into a game','找到了合适的球友，为什么还没约成？'],
  summary:['I researched, designed and launched a community for Chicago tennis and pickleball players. I built it with React 19, Flask and PostgreSQL. My north star was the number of games arranged each week.','我在芝加哥独立做了一个网球和匹克球约球社区。分析从注册到约球成功的每一步后，我发现，流失最多的用户已经看到了推荐的球友，却没有发出邀请。'],
  parts:[
  ['What makes a good match?','匹配规则｜水平相近，还要约得到一起',
@@ -70,12 +70,12 @@ const portfolio=[
   '我把两个人的共同点直接写在卡片上。比如，双方水平都是 3.5，周六上午都有空，附近还有合适的球场。用户一眼就能判断这场球约不约得成。看完推荐后发出邀请的用户占比从 **38% 升至 53%**。'],
  ['A reason to come back between games','社区留存｜打完球，顺手发条动态',
   'A post-game prompt invited players to share check-ins, gear reviews and tips. They contributed **100+ posts** in the first month. After the feed launched, week-two retention rose from **31% to 44%** and weekly games arranged grew about **30% month over month**.',
-  '约球频率有限，我在球局结束后邀请大家打卡、聊装备、分享打球心得。首月用户发布了 **100 多篇**内容。社区动态上线后，次周留存率从 **31% 升至 44%**，每周成功约球数环比增长约 **30%**。']
+  '约球频率有限，我在球局结束后邀请大家打卡、聊装备、分享打球心得。首月用户发布了 **100 多篇**内容。动态功能上线后，次周留存率从 **31% 升至 44%**，每周成功约球数环比增长约 **30%**。']
  ]
 },
 {
  id:'omnibank',title:['OmniBank','OmniBank'],company:['Northwestern University','美国西北大学'],role:['Financial risk project','金融风控项目'],period:['Python','Python'],color:'#945121',
- headline:['Why did this payment get flagged?','十分钟内连付六笔，哪笔值得查？'],
+ headline:['Why did this payment get flagged?','十分钟内连付六笔，为什么触发预警？'],
  summary:['I designed a financial risk platform for small businesses and built its fraud detection agent. The product question was how to bring an unusual transaction to someone’s attention early enough to investigate it.','我为小商户设计了一个交易风控平台，用 Python 开发了欺诈检测模块。演示里可以跟着一笔模拟付款，查看系统为什么提醒商户核查。'],
  parts:[
  ['Following a payment across accounts','合并流水｜先看这家店平时怎么付款',
