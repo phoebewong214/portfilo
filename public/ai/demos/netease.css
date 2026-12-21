@@ -1,0 +1,131 @@
+.netease-ui{--nv:#593bba;--nl:#eeeaff;--nd:#dcdfee;--nm:#636883;--np:16px;position:relative;width:100%;height:100%;color:#1c2239;letter-spacing:-.015em;background:#f5f6fb;font-size:16px;line-height:1.35;text-align:left}
+.netease-ui :is(.ne-head,.ne-line,.ne-entry,.ne-btn,.ne-metric,.ne-definition,.ne-total,.ne-success,.ne-bottom,.ne-flow,.ne-msg,.ne-help,.ne-legend,.ne-sql,.ne-hint,.ne-suggest,.ne-criteria),.netease-ui b{display:flex;align-items:center;gap:8px}
+.netease-ui :is(.ne-line,.ne-total,.ne-bottom){justify-content:space-between}
+.netease-ui .ne-head{height:52px;padding:0 var(--np);gap:10px;background:white;border-bottom:1px solid var(--nd)}
+.netease-ui .ne-head>span{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;color:white;background:linear-gradient(140deg,#9073ff,var(--nv))}
+.netease-ui .ne-head small,.netease-ui .ne-sql button,.netease-ui .ne-metric b{margin-right:0;margin-left:auto}
+.netease-ui small{color:var(--nm);display:block;font-size:13px;line-height:1.3}
+.netease-ui strong{font-size:18px;font-weight:600;letter-spacing:-.035em}
+.netease-ui b{font-weight:600}
+.netease-ui .ne-btn{min-height:36px;justify-content:center;white-space:nowrap;color:#323856;font-size:15px;font-weight:500;line-height:1.16;letter-spacing:-.02em;padding:0 12px;border-radius:8px;transition:background .2s,color .2s,box-shadow .2s}
+.netease-ui .ne-btn:enabled:hover{background:#f2f0ff;box-shadow:inset 0 0 0 1px #ada0ee}
+.netease-ui .ne-on{background:var(--nl);color:var(--nv)}
+.netease-ui .ne-primary{background:var(--nv);color:white;box-shadow:0 2px 3px #170a3d18}
+.netease-ui .ne-primary:enabled:hover{background:#422694;box-shadow:none}
+.netease-ui .ne-primary:disabled{background:#dcdeeb;color:#5e627a;cursor:default}
+.netease-ui .ne-link,.netease-ui .ne-ico{color:var(--nv);min-height:30px;padding:0 7px;font-size:14px}
+.netease-ui .ne-body{position:relative;height:calc(100% - 52px);padding:var(--np)}
+.netease-ui :is(.ne-chart,.ne-lookup,.ne-entry,.ne-preview,.ne-library,.ne-panel,.ne-options,.ne-editor,.ne-hint){border:1px solid var(--nd);background:white;box-shadow:0 2px 4px #28346607;border-radius:12px}
+.netease-ui .ne-chat{height:calc(100% - 66px);display:flex;flex-direction:column;gap:12px}
+.netease-ui .ne-chart{flex:1;min-height:0;display:flex;flex-direction:column;padding:11px 16px 12px}
+.netease-ui .ne-legend{font-size:13px;color:var(--nm);gap:6px}
+.netease-ui .ne-legend i,.netease-ui .ne-legend:before{content:"";display:block;height:10px;width:10px;border-radius:2px;background:#c4b9ff}
+.netease-ui .ne-legend i{margin-left:6px;background:var(--nv)}
+.netease-ui .ne-bars{margin:20px 0 22px;flex:1;display:flex;border-bottom:1px solid var(--nd);background:repeating-linear-gradient(to top,transparent 0 calc(33.33% - 1px),#edefF6 calc(33.33% - 1px) 33.33%)}
+.netease-ui .ne-bars>div{position:relative;flex:1;display:flex;align-items:end;justify-content:center}
+.netease-ui .ne-bars small{position:absolute;top:calc(100% + 5px)}
+.netease-ui .ne-stick{position:relative;width:53%;max-width:43px;border-radius:5px 5px 0 0;background:#c7bcfe;transform-origin:bottom;animation:ne-rise .60s cubic-bezier(.19,.75,.3,1) var(--d) backwards}
+.netease-ui .ne-stick b{position:absolute;bottom:0;width:100%;background:linear-gradient(0deg,#5940bd,#8361ee);border-radius:inherit}
+.netease-ui .ne-stick span{position:absolute;bottom:100%;font-size:13px;left:50%;transform:translateX(-50%)}
+.netease-ui .ne-suggest{justify-content:flex-end}
+.netease-ui .ne-suggest button{font-size:14px;background:#fff;border:1px solid var(--nd);color:var(--nv)}
+.netease-ui .ne-entry{height:54px;margin-top:12px;padding:7px 8px 7px 14px;color:var(--nv)}
+.netease-ui .ne-entry:focus-within,.netease-ui .ne-editor input:focus{border-color:#8470df;box-shadow:0 0 0 3px #7958ed20}
+.netease-ui .ne-entry input{border:none;outline:none;min-width:0;flex:1;color:#1c2239;background:white;font-size:16px}
+.netease-ui .ne-entry input::placeholder{color:#747994}
+.netease-ui .ne-entry button{width:40px}
+.netease-ui .ne-bubble{max-width:100%;align-self:flex-end;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:36px;padding:0 14px;border-radius:12px 12px 2px 12px;color:white;background:#3b325e}
+.netease-ui .ne-metric{font-size:15px;gap:6px}
+.netease-ui .ne-metric>.glyph{color:var(--nv)}
+.netease-ui .ne-metric b{margin:0 4px 0 0}
+.netease-ui .ne-metric button{background:white;border:1px solid var(--nd)}
+.netease-ui .ne-metric .ne-on{border-color:#a48bee;background:var(--nl)}
+.netease-ui .ne-hint,.netease-ui .ne-help{padding:14px;color:#4c526c;font-size:15px;line-height:1.6;align-items:baseline}
+.netease-ui .ne-lookup{padding:11px 16px}
+.netease-ui .ne-lookup .ne-line{height:27px;font-size:15px}
+.netease-ui .ne-lookup .ne-line small{color:#04735b}
+.netease-ui code,.netease-ui pre{font:500 14px/1.32 'Liberation Mono',monospace}
+.netease-ui .ne-definition{font-size:14px;margin:5px 0 10px;color:#4c526c}
+.netease-ui code{padding:2px 6px;background:#f0edff;color:#5133a3;border-radius:4px}
+.netease-ui .ne-sql{border-top:1px solid #eaebf2;padding-top:11px}
+.netease-ui pre{color:#463185;margin:0}
+.netease-ui .ne-toolbar{height:36px;margin:0 0 14px}
+.netease-ui .ne-toolbar strong{white-space:nowrap;display:block;overflow:hidden;text-overflow:ellipsis}
+.netease-ui .ne-toolbar strong svg{display:inline-block;vertical-align:middle;margin-right:7px;color:#008a67}
+.netease-ui .ne-columns{display:grid;grid-template-columns:1.05fr 1fr;gap:12px;height:calc(100% - 50px)}
+.netease-ui .ne-library,.netease-ui .ne-preview{padding:14px 13px;min-width:0}
+.netease-ui .ne-preview>.ne-line:first-child>.glyph,.netease-ui .ne-library>.ne-line>.glyph{color:#7967cc}
+.netease-ui .ne-sort{margin:11px 0 7px;font-size:14px;border:1px solid var(--nd);padding:0 8px}
+.netease-ui .ne-folder,.netease-ui .ne-tag{width:100%;justify-content:flex-start;gap:7px;min-height:39px;padding:0 9px}
+.netease-ui .ne-folder .glyph:last-child{margin-left:auto}
+.netease-ui .ne-branch{border-left:1px solid var(--nd);margin:3px 0 3px 17px}
+.netease-ui .ne-tag{background:none;font-size:14px;letter-spacing:-.02em}
+.netease-ui .ne-tag span{width:16px;height:16px;border:1px solid #b4bad1;border-radius:4px;color:white;display:grid;place-items:center}
+.netease-ui .ne-tag.ne-on span{background:var(--nv);border-color:var(--nv)}
+.netease-ui .ne-total{padding:13px 0;gap:4px}
+.netease-ui .ne-total strong{font-size:30px;letter-spacing:-.04em;display:block}
+.netease-ui .ne-ring{width:72px;height:72px;position:relative;display:grid;place-items:center;color:var(--nv);font-weight:600;font-size:15px}
+.netease-ui .ne-ring svg{position:absolute;inset:0;width:100%;height:100%;fill:none;transform:rotate(-90deg);stroke:#eceafa;stroke-width:5}
+.netease-ui .ne-ring svg circle+circle{stroke:#7455d2;transition:stroke-dasharray .54s ease}
+.netease-ui .ne-criteria{border-top:1px solid var(--nd);height:36px}
+.netease-ui .ne-empty{font-style:italic}
+.netease-ui .ne-remove{min-height:28px;margin:2px 0;width:100%;font-size:14px;justify-content:space-between;color:#50368d;background:#f2f0fb;padding-inline:9px}
+.netease-ui .ne-shade{position:absolute;inset:0;background:#1714384d;display:grid;place-items:center;z-index:2}
+.netease-ui .ne-editor{width:min(92%,346px);padding:19px;box-shadow:0 12px 40px #201c521f}
+.netease-ui .ne-editor label{font-size:14px;display:block;margin:15px 0 20px;color:var(--nm)}
+.netease-ui .ne-editor input{width:100%;display:block;padding:9px 11px;margin-top:5px;border:1px solid var(--nd);border-radius:8px;color:#21283b;outline:none;font-size:16px}
+.netease-ui .ne-ads{display:grid;height:100%;grid-template-rows:83px 1fr 42px;gap:14px}
+.netease-ui .ne-connect{display:grid;grid-template-columns:1fr 52px 1fr;align-items:end;gap:6px}
+.netease-ui .ne-port{position:relative;min-width:0}
+.netease-ui .ne-port small{margin-bottom:7px}
+.netease-ui .ne-open{display:flex;min-height:56px;border:1px solid var(--nd);background:white;border-radius:10px;justify-content:flex-start;width:100%;padding-inline:14px;gap:10px}
+.netease-ui .ne-open[aria-expanded=true]{border-color:var(--nv)}
+.netease-ui .ne-open>.glyph:first-child{color:var(--nv)}
+.netease-ui .ne-open>.glyph:last-child{margin-left:auto}
+.netease-ui .ne-options{padding:5px;position:absolute;min-width:100%;top:calc(100% + 4px);z-index:3;box-shadow:0 8px 26px #1413331c}
+.netease-ui .ne-port:last-child .ne-options{right:0}
+.netease-ui .ne-options button{justify-content:space-between;width:100%;min-height:44px}
+.netease-ui .ne-options button small{margin:0}
+.netease-ui .ne-flow{height:56px;justify-content:center;color:#746a9a}
+.netease-ui .ne-done{color:#04856c;animation:ne-pass .8s 2 both}
+.netease-ui .ne-panel{padding:17px;min-height:0;position:relative}
+.netease-ui .ne-msg{height:100%;justify-content:center;text-align:center;color:var(--nm);flex-direction:column;font-size:15px}
+.netease-ui .ne-mapping{margin-top:14px;display:grid;gap:9px}
+.netease-ui .ne-map{display:grid;grid-template-columns:17px 1fr 25px 1fr;min-height:49px;width:100%;border:1px solid var(--nd);justify-items:start}
+.netease-ui .ne-map.ne-on{border-color:#a18fe8}
+.netease-ui .ne-radio{width:16px;height:16px;border-radius:50%;border:1px solid #9b9fb7;background:white}
+.netease-ui .ne-on .ne-radio{border:5px solid var(--nv)}
+.netease-ui .ne-map code{background:transparent;color:inherit;padding:0}
+.netease-ui .ne-success{color:#007757;font-size:15px;font-weight:600}
+.netease-ui :is(.ne-lookup,.ne-bubble,.ne-hint,.ne-editor,.ne-options,.ne-panel,.ne-branch,.ne-remove,.ne-total strong,.ne-success){animation:ne-appear .32s ease both}
+@keyframes ne-rise{from{transform:scaleY(.05)}to{transform:scaleY(1)}}
+@keyframes ne-pass{0%{opacity:0;transform:translateX(-10px)}45%{opacity:1}95%{transform:translateX(10px)}100%{transform:none}}
+@keyframes ne-appear{from{transform:translateY(6px);opacity:.12}to{transform:none;opacity:1}}
+.compact .netease-ui{--np:12px}
+.compact .netease-ui .ne-line{gap:5px}
+.compact .netease-ui .ne-suggest{gap:5px;justify-content:space-between}
+.compact .netease-ui .ne-suggest button{padding:0 6px;font-size:13px}
+.compact .netease-ui .ne-metric button{padding:0 10px}
+.compact .netease-ui .ne-lookup{padding:10px}
+.compact .netease-ui .ne-lookup pre{font-size:12px}
+.compact .netease-ui .ne-columns{grid-template-columns:1.05fr 1fr;gap:6px}
+.compact .netease-ui .ne-library,.compact .netease-ui .ne-preview{padding:15px 8px}
+.compact .netease-ui .ne-columns b{font-size:15px}
+.compact .netease-ui .ne-total strong{font-size:24px}
+.compact .netease-ui .ne-total small{font-size:13px;max-width:80px}
+.compact .netease-ui .ne-ring{width:59px;height:59px;font-size:13px}
+.compact .netease-ui .ne-folder{padding:0 6px;font-size:14px}
+.compact .netease-ui .ne-branch{margin-left:5px}
+.compact .netease-ui .ne-tag{padding:0 4px;font-size:14px;gap:5px}
+.compact .netease-ui .ne-remove{font-size:13px;padding:0 5px;min-height:32px}
+.compact .netease-ui .ne-open{font-size:14px;gap:4px;padding-inline:6px}
+.compact .netease-ui .ne-open .glyph:first-child{display:none}
+.compact .netease-ui .ne-connect{grid-template-columns:1fr 25px 1fr;gap:4px}
+.compact .netease-ui .ne-panel{padding:14px}
+.compact .netease-ui .ne-map{padding:0 9px;font-size:14px}
+.netease-ui .ne-builder{height:100%}
+.netease-ui .ne-tag:not(.ne-on) span svg{visibility:hidden}
+.netease-ui .ne-lookup:has(pre){padding-block:6px}
+.netease-ui .ne-lookup:has(pre) .ne-definition{margin:3px 0 5px}
+.netease-ui .ne-lookup:has(pre) .ne-sql{padding-top:6px}
+.compact .netease-ui .ne-remove{min-height:29px}

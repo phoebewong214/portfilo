@@ -1,0 +1,114 @@
+.rallypoint-ui {
+  --rp-ink:#0c392b;--rp-gr:#0b5c44;--rp-lime:#dafe73;--rp-line:#dce7df;--rp-sub:#49675c;
+  width:100%;height:100%;color:var(--rp-ink);background:#fffefa;font-size:16px;line-height:1.26;display:flex;flex-direction:column;text-align:left;font-variant-numeric:tabular-nums
+}
+.rallypoint-ui :is(b,strong){font-weight:600}
+.rallypoint-ui button{transition:background .23s,box-shadow .23s,transform .2s,color .23s;color:inherit;cursor:pointer;white-space:nowrap}
+.rallypoint-ui button:active{transform:scale(.96)}
+.rallypoint-ui .glyph{flex-shrink:0}
+.rallypoint-ui :is(.rp-toolbar,.rp-toolbar b,.rp-filters,.rp-filters button,.rp-listhead,.rp-free,.rp-primary,.rp-secondary,.rp-row,.rp-person,.rp-why,.rp-done,.rp-fit,.rp-summary>div,.rp-post,.rp-like,.rp-notice,.rp-location,.rp-actions){display:flex;align-items:center;gap:8px}
+.rallypoint-ui .rp-toolbar{height:56px;justify-content:space-between;background:var(--rp-ink);color:white;padding:0 17px;position:relative;z-index:3}
+.rallypoint-ui .rp-toolbar b{font-size:17px;gap:5px}
+.rallypoint-ui .rp-toolbar b svg{color:var(--rp-lime)}
+.rallypoint-ui .rp-filters{position:relative}
+.rallypoint-ui .rp-filters button{padding:0 11px;height:34px;border-radius:20px;background:#ffffff16;color:#fff;font-size:14px;gap:6px;font-weight:500}
+.rallypoint-ui .rp-filters button[aria-pressed=true]{background:var(--rp-lime);color:var(--rp-ink)}
+.rallypoint-ui .rp-filters button:hover{box-shadow:0 0 0 2px #e7ffb58c}
+.rallypoint-ui .rp-pop{position:absolute;top:40px;left:0;background:white;box-shadow:0 10px 28px #11352a32;padding:5px;border-radius:14px;width:132px;animation:rp-in .28s both}
+.rallypoint-ui .rp-pop button{color:var(--rp-ink);width:100%;height:35px;border-radius:10px;justify-content:space-between}
+.rallypoint-ui .rp-pop button:hover{background:#eaf4eb;box-shadow:none}
+.rallypoint-ui .rp-body{flex:1;display:grid;grid-template-columns:286px 1fr;min-height:0}
+.rallypoint-ui .rp-map{position:relative;isolation:isolate;overflow:hidden;background:#e5efd0}
+.rallypoint-ui :is(.rp-tile,.rp-basemap,.rp-route,.rp-court){position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:block;stroke:none;fill:none}
+.rallypoint-ui .rp-basemap text{font-family:inherit}
+.rallypoint-ui .rp-route path{stroke-dasharray:1;stroke-dashoffset:0;animation:rp-trace .58s ease both}
+.rallypoint-ui .rp-face{width:38px;height:38px;display:grid;place-content:center;flex:none;border-radius:50%;background:#d1f9be;font-size:17px;font-weight:700;color:var(--rp-ink)}
+.rallypoint-ui .rp-marker,.rallypoint-ui .rp-here{position:absolute;transform:translate(-50%,-50%);border-radius:30px;display:flex;align-items:center;padding:4px 9px 4px 4px;gap:4px;background:#fffefa;box-shadow:0 4px 9px #1139282b;font-size:14px;line-height:1;font-weight:600;animation:rp-pin .35s ease both}
+.rallypoint-ui .rp-marker .rp-face{width:23px;height:23px;font-size:13px}
+.rallypoint-ui .rp-marker:hover,.rallypoint-ui .rp-marker.rp-picked{z-index:1;background:var(--rp-ink);color:white;box-shadow:0 0 0 3px #ffffffe0,0 6px 12px #0b3f3959}
+.rallypoint-ui .rp-marker:active{transform:translate(-50%,-50%) scale(.96)}
+.rallypoint-ui .rp-here{left:58%;top:79%;padding:7px 10px;gap:7px;background:var(--rp-ink);color:white}
+.rallypoint-ui .rp-here span{display:block;width:10px;height:10px;background:var(--rp-lime);border-radius:50%;box-shadow:0 0 0 3px #ffffff24}
+.rallypoint-ui .rp-side{min-width:0;position:relative;padding:16px}
+.rallypoint-ui .rp-listhead{justify-content:space-between;height:30px}
+.rallypoint-ui .rp-listhead b,.rallypoint-ui .rp-community>b{font-size:18px;letter-spacing:-.035em}
+.rallypoint-ui .rp-listhead span{font-size:14px;color:var(--rp-sub)}
+.rallypoint-ui .rp-results,.rallypoint-ui .rp-profile{display:flex;flex-direction:column;gap:9px;height:100%}
+.rallypoint-ui .rp-row{width:100%;text-align:left;background:white;border:1px solid var(--rp-line);border-radius:14px;height:65px;padding:0 10px;gap:9px;animation:rp-in .28s ease both}
+.rallypoint-ui .rp-side small{font-size:13px;display:block;color:var(--rp-sub);line-height:1.35;margin-top:2px}
+.rallypoint-ui .rp-row:hover,.rallypoint-ui .rp-secondary:hover,.rallypoint-ui .rp-option:hover{background:#edf8df}
+.rallypoint-ui .rp-row b,.rallypoint-ui .rp-person b{font-size:17px}
+.rallypoint-ui .rp-free{font-size:13px;margin-left:auto;font-weight:500}
+.rallypoint-ui .rp-fit{font-size:14px;background:#e7f6cd;padding:13px;border-radius:10px;animation:rp-in .3s ease both}
+.rallypoint-ui .rp-person{gap:11px}
+.rallypoint-ui .rp-profile{justify-content:space-between;gap:8px;animation:rp-in .3s ease both}
+.rallypoint-ui .rp-back,.rallypoint-ui .rp-listhead>button{display:grid;place-items:center;width:33px;height:33px;background:#eef3eb;border-radius:50%}
+.rallypoint-ui .rp-detail{border-radius:13px;overflow:hidden;background:#e8f6db}
+.rallypoint-ui .rp-why{height:43px;padding:0 12px;justify-content:start;font-size:15px;font-weight:600;width:100%;gap:6px}
+.rallypoint-ui .rp-why svg:last-child{margin-left:auto}
+.rallypoint-ui .rp-reasons{display:grid;grid-template-columns:repeat(3,1fr);padding:4px 3px 11px;text-align:center;animation:rp-in .25s both}
+.rallypoint-ui .rp-reasons div{display:grid;justify-items:center;gap:3px;font-size:13px}
+.rallypoint-ui .rp-reasons div+div{border-left:1px solid #cfe2cd}
+.rallypoint-ui .rp-reasons strong{font-size:16px}
+.rallypoint-ui .rp-actions>*{flex:1}
+.rallypoint-ui .rp-times b{display:block;font-size:14px;margin-bottom:7px}
+.rallypoint-ui .rp-option,.rallypoint-ui .rp-secondary,.rallypoint-ui .rp-primary,.rallypoint-ui .rp-disabled{display:flex;justify-content:center;align-items:center;height:41px;background:white;border:1px solid #cbd9cd;font-size:15px;font-weight:600;border-radius:12px}
+.rallypoint-ui .rp-option{height:36px;font-size:14px}
+.rallypoint-ui .rp-option[aria-pressed=true]{background:var(--rp-lime);border-color:var(--rp-gr)}
+.rallypoint-ui .rp-primary{background:var(--rp-ink);color:#fff;border-color:transparent}
+.rallypoint-ui .rp-primary svg{color:var(--rp-lime)}
+.rallypoint-ui .rp-primary:hover{background:var(--rp-gr)}
+.rallypoint-ui .rp-disabled{background:#eef0e9;color:#57685e;border-color:transparent}
+.rallypoint-ui .rp-check{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:9px;flex:1;animation:rp-in .3s both}
+.rallypoint-ui .rp-status{border-radius:50%;background:var(--rp-lime);width:54px;height:54px;display:grid;place-items:center}
+.rallypoint-ui .rp-check b{font-size:21px;letter-spacing:-.03em}
+.rallypoint-ui .rp-check span{font-size:15px;color:var(--rp-sub)}
+.rallypoint-ui .rp-done{font-size:14px;color:var(--rp-lime)}
+.rallypoint-ui .rp-location{position:absolute;left:14px;bottom:15px;background:#103928ef;padding:9px 14px;color:white;border-radius:22px;font-size:14px}
+.rallypoint-ui .rp-summary{padding-bottom:15px;border-bottom:1px solid var(--rp-line)}
+.rallypoint-ui .rp-community,.rallypoint-ui .rp-writer{display:flex;flex-direction:column;gap:16px;margin-top:16px;animation:rp-in .3s ease both}
+.rallypoint-ui .rp-writer input{height:51px;border:1px solid #b6cfbd;background:white;border-radius:10px;padding:0 12px;color:inherit;width:100%;font:inherit;font-size:15px}
+.rallypoint-ui .rp-writer input:focus{border-color:var(--rp-gr);outline:2px solid #c2e7c7}
+.rallypoint-ui .rp-post{padding:12px;border-radius:14px;background:#f0f4ee;gap:10px}
+.rallypoint-ui .rp-post>div{flex:1;min-width:0}
+.rallypoint-ui .rp-post>button{display:flex;align-items:center;justify-content:center;min-width:32px;height:34px;font-size:14px;gap:4px}
+.rallypoint-ui .rp-like[aria-pressed=true] svg{color:#c73b47;fill:#c73b47}
+.rallypoint-ui .rp-post small{overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rallypoint-ui .rp-own{background:#e6f5ce}
+.rallypoint-ui .rp-mood{display:inline-block;font-size:13px;margin-top:4px;font-weight:600}
+.rallypoint-ui .rp-notice{font-size:14px;color:var(--rp-gr);font-weight:600}
+@keyframes rp-in{from{opacity:.25;translate:0 7px}to{opacity:1;translate:none}}
+@keyframes rp-pin{from{opacity:.1;translate:0 5px}to{opacity:1;translate:none}}
+@keyframes rp-trace{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.compact .rallypoint-ui .rp-toolbar{height:52px;padding:0 12px}
+.compact .rallypoint-ui .rp-toolbar b{font-size:16px}
+.compact .rallypoint-ui .rp-body{grid-template-columns:100%;grid-template-rows:127px minmax(0,1fr)}
+.compact .rallypoint-ui .rp-side{padding:10px 14px}
+.compact .rallypoint-ui .rp-results,.compact .rallypoint-ui .rp-profile{gap:6px}
+.compact .rallypoint-ui .rp-row{height:48px}
+.compact .rallypoint-ui .rp-face{width:33px;height:33px;font-size:15px}
+.compact .rallypoint-ui .rp-marker .rp-face{width:23px;height:23px}
+.compact .rallypoint-ui .rp-side small{margin-top:0}
+.compact .rallypoint-ui .rp-row b,.compact .rallypoint-ui .rp-person b{font-size:16px}
+.compact .rallypoint-ui .rp-listhead{height:26px}
+.compact .rallypoint-ui .rp-why{height:30px}
+.compact .rallypoint-ui .rp-reasons{padding:1px 3px 5px}
+.compact .rallypoint-ui .rp-reasons div{gap:1px}
+.compact .rallypoint-ui .rp-reasons svg{display:none}
+.compact .rallypoint-ui .rp-reasons strong{font-size:15px}
+.compact .rallypoint-ui .rp-times b{font-size:13px;margin-bottom:5px}
+.compact .rallypoint-ui .rp-option{height:33px}
+.compact .rallypoint-ui :is(.rp-primary,.rp-disabled,.rp-secondary){height:37px}
+.compact .rallypoint-ui .rp-check{gap:5px}
+.compact .rallypoint-ui .rp-status{width:40px;height:40px}
+.compact .rallypoint-ui .rp-summary{padding-bottom:6px}
+.compact .rallypoint-ui .rp-community,.compact .rallypoint-ui .rp-writer{gap:8px;margin-top:9px}
+.compact .rallypoint-ui .rp-post{padding:7px}
+.compact .rallypoint-ui .rp-post small{-webkit-line-clamp:2}
+.compact .rallypoint-ui .rp-writer input{height:45px}
+.compact .rallypoint-ui .rp-location{bottom:8px;left:8px;padding:6px 10px}
+.compact .rallypoint-ui .rp-court{object-fit:cover}
+.compact .rallypoint-ui .rp-basemap{height:255%;top:-98%}
+.compact .rallypoint-ui .rp-basemap text{display:none}
+.compact .rallypoint-ui .rp-row{padding-inline:12px}
+.rallypoint-ui button:focus-visible,.rallypoint-ui input:focus-visible{outline:2px solid #3c50ce;outline-offset:2px}
