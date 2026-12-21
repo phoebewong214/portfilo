@@ -105,16 +105,16 @@ window.products.netease=({t,ic,esc})=>{
     plan:[
       [
        {do:'query',type:yesterday,note:t('Ask a question in a merchant’s own words','输入商家日常会问的问题')},
-       {do:'ask',note:t('Detect two valid meanings of “orders”','识别“订单”的两种统计口径')},
-       {do:'paid',note:t('Look up the payment definition before writing SQL','先检索支付口径，再生成查询')},
+       {do:'ask',note:t('Detect two valid meanings of “orders”','按下单时间算，还是按付款时间算？')},
+       {do:'paid',note:t('Look up the payment definition before writing SQL','查清已支付订单的定义，再生成 SQL')},
        {do:'run',note:t('Group paid orders by payment time','按支付时间汇总订单')},
        {do:'sql',note:t('Inspect which timestamp the query used','核对查询采用的时间字段')},
        {do:'chart',note:t('Return to the breakdown by time','返回分时订单量'),wait:1900}
       ],[
        {do:'popular',note:t('Sort tag groups by usage','按使用热度调整标签顺序')},
        {do:'folder0',note:t('Open the purchase history branch','展开购买行为标签')},
-       {do:'tag0',note:t('Preview customers who paid in the last 30 days','预览近 30 天有支付的用户')},
-       {do:'tag1',note:t('Narrow the segment to repeat buyers','叠加条件，只保留回购用户')},
+       {do:'tag0',note:t('Preview customers who paid in the last 30 days','看看近 30 天内付过款的用户有哪些')},
+       {do:'tag1',note:t('Narrow the segment to repeat buyers','再加一个条件，只看回头客')},
        {do:'save',note:t('Check the audience size before saving','保存前确认人群规模')},
        {do:'confirm',note:t('Save the segment for ad delivery','将回购人群保存为投放人群包')}
       ],[

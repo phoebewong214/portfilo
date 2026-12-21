@@ -92,7 +92,7 @@ window.mountProduct=(host,p,kit,old)=>{
  }
  function status(msg){
    const live=state.running,seq=chapters[ch];
-   const title=live?t('Pause demo','暂停演示'):custom?t('Replay this workflow','重播当前流程'):finished?t('Replay demo','重新演示'):t('Play demo','播放演示');
+   const title=live?t('Pause demo','暂停演示'):custom?t('Replay this workflow','重播本段'):finished?t('Replay demo','重新演示'):t('Play demo','播放演示');
    const symbol=live?'pause':(finished||custom)?'restart':'play';
    if(play.dataset.icon!==symbol){
      play.innerHTML=symbol==='restart'?ic('refresh',19):icon(symbol);
@@ -106,8 +106,8 @@ window.mountProduct=(host,p,kit,old)=>{
    q('.pilot-next').disabled=finished;
    mode.textContent=custom?t('Your turn','自由操作'):finished?t('Demo complete','演示完成'):
     (live?t('Guided demo','自动演示'):t('Demo paused','演示暂停'))+' · '+product.titles[ch]+'  '+Math.min(done+1,seq.length)+' / '+seq.length;
-   note.textContent=custom?t('Explore the controls or replay this workflow.','试试其他操作，或重新播放当前流程。'):
-    finished?t('Try it yourself or choose another tab.','可以直接操作，也可以切换其他功能。'):
+   note.textContent=custom?t('Explore the controls or replay this workflow.','可以自己试一试，或重新播放。'):
+    finished?t('Try it yourself or choose another tab.','点击原型试用，或选择其他演示。'):
     msg||cycle?.action.note||seq[Math.min(done,seq.length-1)].note;
  }
  function clearFx(){

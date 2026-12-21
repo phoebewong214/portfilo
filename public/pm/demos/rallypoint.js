@@ -85,14 +85,14 @@ window.products.rallypoint = ({t,ic,esc}) => {
        {do:'l35',note:t('Keep nearby players at level 3.5.','只看水平同为 3.5 的附近球友。')},
        {do:'am',note:t('Check who can play on Saturday morning.','筛选周六上午也有空的人。')},
        {do:'pin3',note:t('Open Sam’s profile from the map.','在地图上打开 Sam 的资料。')}],
-      [{do:'why',note:t('Show the reasons behind the recommendation.','展开看看匹配的理由。')},
+      [{do:'why',note:t('Show the reasons behind the recommendation.','看看你和 Sam 为什么合拍。')},
        {do:'time0',note:t('Choose a time both players have free.','选一个两人都空闲的时间。')},
        {do:'invite',note:t('Check the court and time before sending.','确认球场和时间。')},
        {do:'send',note:t('Send the invitation to Sam.','向 Sam 发出邀请。')}],
-      [{do:'write',note:t('Invite players to check in after a game.','打完球后，引导用户打卡。')},
+      [{do:'write',note:t('Invite players to check in after a game.','球打完了，来打个卡吧。')},
        {do:'text',type:t('Practiced my backhand with Sam.','和 Sam 一起练了反手。'),note:t('Write a short note about the game.','写下这场球的感受。')},
        {do:'mood1',note:t('Add a tag for the type of game.','给这场球加上标签。')},
-       {do:'post',note:t('See the check-in appear in the community.','把新的打卡分享到球友社区。')},
+       {do:'post',note:t('See the check-in appear in the community.','把这条动态分享给球友。')},
        {do:'like',note:t('React to another player’s update.','看看其他球友的动态，点个赞。')}]
     ],
     initial(ch){

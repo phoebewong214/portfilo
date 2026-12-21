@@ -91,10 +91,10 @@ window.products.omnibank=({t,ic})=>{
     {do:'match',note:t('One payment has no matching receipt','对账后发现一笔付款缺少凭证'),wait:1950}],
    [{do:'inspect',note:t('The payment is nine times the usual amount','这笔付款是平常金额的 9 倍')},
     {do:'signal1',note:t('Check the time against normal trading hours','对照日常交易时段，检查付款时间')},
-    {do:'signal2',note:t('Six payments were made within ten minutes','同一商户 10 分钟内付了 6 笔款')},
+    {do:'signal2',note:t('Six payments were made within ten minutes','10 分钟内向同一家商户付款 6 次')},
     {do:'compare',note:t('Trace how each signal contributes to the flag','查看每个信号对风险判断的贡献')}],
-   [{do:'model1',note:t('Compare a weighted score with votes across trees','对比单个模型的加权评分和多棵树的投票')},
-    {do:'tree2',note:t('One tree did not flag this amount','其中一棵树没有对这笔金额预警')},
+   [{do:'model1',note:t('Compare a weighted score with votes across trees','对照逻辑回归的评分和随机森林的投票结果')},
+    {do:'tree2',note:t('One tree did not flag this amount','这棵决策树认为金额正常')},
     {do:'tree3',note:t('This tree considers both size and timing','这棵树同时考虑支付金额和时间')},
     {do:'queue',note:t('Send the payment to a person for review','把异常交易交给审核人员进一步核查'),wait:2200}]
   ],

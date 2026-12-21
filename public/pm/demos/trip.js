@@ -106,18 +106,18 @@ window.products.trip = ({t, ic, esc}) => {
     titles:[t('AI detection','AI 检测'),t('Review queue','审核队列'),t('Threads','旅行问答')],
     plan:[
       [{do:'photo',note:t('Inspect the face flagged by the detector.','放大被初筛标记的人脸。')},
-       {do:'prompts',note:t('Ask several prompts about the same face.','对同一张人脸交叉提问，比较结论。')},
+       {do:'prompts',note:t('Ask several prompts about the same face.','换几组提示词，看模型的判断是否一致。')},
        {do:'verify',note:t('Resolve conflicting checks using the original.','初筛结果冲突，调取高清原图再次核实。')},
        {do:'report',note:t('Compare precision and recall on the same 358 clusters.','在同一批 358 个人脸分组上比较精确率与召回率。'),wait:2800}],
-      [{do:'article0',note:t('Open the original post to check context.','查看原文，核对图片的上下文。')},
-       {do:'savePhoto',note:t('Add the checked photo to a batch.','将已核对的图片加入批量操作。')},
+      [{do:'article0',note:t('Open the original post to check context.','打开原帖，看看作者如何描述这张照片。')},
+       {do:'savePhoto',note:t('Add the checked photo to a batch.','勾选这张已核对的图片。')},
        {do:'pick1',note:t('Select a second case from Ctrip.','再选择一条来自携程的记录。')},
        {do:'review',note:t('Check who can submit a review or remove a post.','确认哪些角色能提交复核，哪些能下线文章。')},
        {do:'confirm',note:t('Submit both reviews and update the queue.','一次提交两项复核，查看队列状态变化。'),wait:1950}],
       [{do:'post0',note:t('Check if the request has enough information.','先判断信息是否足够回答旅客的问题。')},
-       {do:'draft',note:t('Ask for the route before quoting a timetable.','先问清出发站和到达站，避免编造时刻。')},
+       {do:'draft',note:t('Ask for the route before quoting a timetable.','先问清起点和终点，再查时刻表。')},
        {do:'facts',note:t('Check the draft for unsupported claims.','检查草稿中是否包含未经核实的信息。')},
-       {do:'send',note:t('Leave the final decision to a human reviewer.','将草稿送交人工审核，保留最后的决定权。'),wait:2150}]
+       {do:'send',note:t('Leave the final decision to a human reviewer.','提交给运营审核，由运营决定是否发布。'),wait:2150}]
     ],
     initial,
     act(s,k){

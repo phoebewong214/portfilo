@@ -101,6 +101,8 @@ function build(){
  const saved=demos.map(p=>p.snapshot());
  watcher?.disconnect();demos.forEach(d=>d.destroy());
  root.lang=zh?'zh-CN':'en';
+ document.title=t('Tszching(Phoebe) Wang · AI Product Manager','王芷晴 Phoebe Wang · AI 产品经理作品集');
+ $('h1').setAttribute('aria-label',t('Tszching(Phoebe) Wang','王芷晴 Phoebe Wang'));
  labels.forEach(([el,orig])=>el.innerHTML=zh?el.dataset.zh:orig);
  lang.setAttribute('aria-label',t('切换到中文','Switch to English'));
  $('#close').setAttribute('aria-label',t('Close','关闭'));
@@ -148,7 +150,7 @@ lang.onclick=()=>{
 };
 $('#copy').onclick=async()=>{
  const feedback=$('#feedback'),address=$('.social').href;
- try{await navigator.clipboard.writeText(address);feedback.textContent=t('LinkedIn URL copied','主页链接已复制')}
+ try{await navigator.clipboard.writeText(address);feedback.textContent=t('LinkedIn URL copied','已复制 LinkedIn 链接')}
  catch{const el=document.createElement('input');el.readOnly=true;el.value=address;el.setAttribute('aria-label','LinkedIn URL');feedback.replaceChildren(el);el.select()}
 };
 motion.addEventListener?.('change',()=>{

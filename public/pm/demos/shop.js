@@ -191,7 +191,7 @@ window.products.shop=({t,ic,esc})=>{
   [
    {...step('query','Search for lightweight, noise-cancelling headphones','输入买家想要的耳机特性'),type:t('Lightweight noise cancelling headphones','轻便降噪耳机')},
    step('lookup','Tag the query, then rank matches by orders','标注轻量和降噪，再按成交量排序',1750),
-   step('apply','Lead with noise cancellation in the short title','降噪标签下成交更多，把它写在前面',1750),
+   step('apply','Lead with noise cancellation in the short title','搜“降噪”的买家下单更多，标题先写降噪',1750),
    step('cat1','Switch to womenswear and compare fit with length','换到女装，对比版型与裙长',1150),
    step('apply','Show the wrap fit first','让收腰版型出现在标题最前面',1550),
    step('cat2','Look at searches for small apartments','切到家居，查看小户型买家的搜索',1050),
@@ -209,7 +209,7 @@ window.products.shop=({t,ic,esc})=>{
    step('apply','Use saves to explain why travelers noticed it','结合旅行耳机收藏记录生成理由',1650),
    step('person1','For a bestseller comparison, show sales','买家在对比热销款，推荐理由展示销量',1650),
    step('person2','For work calls, surface a relevant review','白领关注开会通话，优先展示相关评价',1800),
-   step('person3','For long wear, find evidence about comfort','关注长时间佩戴时，换成舒适度评价',1800),
+   step('person3','For long wear, find evidence about comfort','想知道久戴夹不夹耳朵？看看买家怎么说',1800),
    step('signal0','Compare that review with a sales count','对比同一件商品的销量信息',1200),
    step('signal1','Return to the evidence that answers the question','换回能回答买家顾虑的佩戴体验',1650)
   ],[
@@ -218,7 +218,7 @@ window.products.shop=({t,ic,esc})=>{
    step('apply','Apply the adjusted first-order coupon','应用调整后的首单券',1200),
    step('group1','Check purchase history for returning buyers','查看老客的购买记录和复购优惠',1550),
    step('group2','Offer delivery as an active member benefit','活跃用户可以改用会员包邮权益',1550),
-   step('group3','Compare the payback on a win-back offer','针对潜在流失用户，重算召回回本周期',1750),
+   step('group3','Compare the payback on a win-back offer','给快流失的老客发券，多久能回本？',1750),
    step('apply','Apply the win-back coupon within budget','回本周期符合要求，应用召回券',2000)
   ]
  ];

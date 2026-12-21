@@ -184,3 +184,8 @@ html[lang=zh-CN] :is(.story p,.intro,.about p){line-height:1.81}
  .shortcuts{column-gap:11px}.shortcuts a{font-size:.88rem}.shortcuts .badge{width:1.15em}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+html[lang=zh-CN] .who h1{letter-spacing:.015em;line-height:1.12}
+html[lang=zh-CN] .who h1 em{font-size:.89em}
+html[lang=zh-CN] :is(.intro,.story p,.about p,.cue){text-wrap:pretty;line-break:strict}
+html[lang=zh-CN] :is(.story h4,.cue){text-wrap:balance}
